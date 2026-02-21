@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GetStartedApp", "GetStartedApp.csproj", "{3CD4DD96-AA89-4A44-B20F-0A0E6EF167DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3CD4DD96-AA89-4A44-B20F-0A0E6EF167DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CD4DD96-AA89-4A44-B20F-0A0E6EF167DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CD4DD96-AA89-4A44-B20F-0A0E6EF167DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CD4DD96-AA89-4A44-B20F-0A0E6EF167DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
